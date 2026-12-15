@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "FXu47tboawI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hp\\source\\repos\\VBPractice\\VBPractice\\VBPractice.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.16\\microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.16\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.16\\microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.netcore.app.runtime.nativeaot.win-x64\\10.0.16\\microsoft.netcore.app.runtime.nativeaot.win-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
