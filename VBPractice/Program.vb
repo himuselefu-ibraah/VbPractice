@@ -1,30 +1,40 @@
 Imports System
 Module Chris
     Sub Main()
-        Dim day As Integer
+        Dim marks(4) As Integer
+        Dim total As Integer = 0
+        Dim highest As Integer
 
-        Console.WriteLine("Enter a number between 1 and 7:")
-        day = Convert.ToInt32(Console.ReadLine())
+        Console.WriteLine("Enter Five Student Marks ")
 
-        Select Case day
-            Case 1
-                Console.WriteLine("Monday")
-            Case 2
-                Console.WriteLine("Tuesday")
-            Case 3
-                Console.WriteLine("Wednesday")
-            Case 4
-                Console.WriteLine("Thursday")
-            Case 5
-                Console.WriteLine("Friday")
-            Case 6
-                Console.WriteLine("Saturday")
-            Case 7
-                Console.WriteLine("Sunday")
-            Case Else
-                Console.WriteLine("Invalid input. Please enter a number between 1 and 7.")
-                Console.ReadKey()
+        'collect marks
+        For i As Integer = 0 To 4
+            Console.WriteLine("Enter Mark for Student " & (i + 1) & ": ")
+            marks(i) = Convert.ToInt32(Console.ReadLine())
+            total = total + marks(i)
+        Next
 
-        End Select
+        'calculate average
+        Dim average As Double = total / 5
+        'find highest mark
+        highest = marks(0)
+        For i As Integer = 1 To 4
+            If marks(i) > highest Then
+                highest = marks(i)
+            End If
+        Next
+        'Display results
+        Console.WriteLine("The Total Marks is: " & total)
+        Console.WriteLine("The Average Mark is: " & average)
+        Console.WriteLine("The Highest Mark is: " & highest)
+        Console.ReadKey()
+
+
+
+
+
+
+
+
     End Sub
 End Module

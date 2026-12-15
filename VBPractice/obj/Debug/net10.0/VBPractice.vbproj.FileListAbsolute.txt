@@ -14,3 +14,4 @@ C:\Users\hp\source\repos\VBPractice\VBPractice\obj\Debug\net10.0\VBPractice.pdb
 C:\Users\hp\source\repos\VBPractice\VBPractice\obj\Debug\net10.0\VBPractice.genruntimeconfig.cache
 C:\Users\hp\source\repos\VBPractice\VBPractice\obj\Debug\net10.0\ref\VBPractice.dll
 C:\Users\hp\source\repos\VBPractice\VBPractice\obj\Debug\net10.0\VBPractice.vbproj.Up2Date
+C:\Users\hp\source\repos\VBPractice\VBPractice\obj\Debug\net10.0\VBPractice.sourcelink.json
